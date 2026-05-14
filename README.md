@@ -56,4 +56,4 @@ The system classifies textual data into sentiment categories by leveraging deep 
 
 1. Clone the repository
 ```bash
-git clone https://github.com/Nazeer-30/Sentiment-Analysis-using-BERT
+git clone https://github.com/Nazeer-30/sentiment-analysis-bert
